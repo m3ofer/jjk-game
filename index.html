@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stickman Game</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #111;
+        }
+        #game {
+            display: block;
+        }
+        #characterSelect {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: white;
+            font-family: Arial, sans-serif;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+    <div id="characterSelect">
+        <label for="characters">Choose character:</label>
+        <select id="characters">
+            <option value="gojo">Gojo</option>
+            <option value="sukuna">Ryomen Sukuna</option>
+        </select>
+        <button id="startBtn">Start Game</button>
+    </div>
+    <canvas id="game"></canvas>
+
+    <script type="module" src="./game.js"></script>
+</body>
+</html>
